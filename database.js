@@ -7615,6 +7615,22 @@ const database = {
                 "size": "69KB",
                 "date": "22/11/26",
                 "caption": "Iron Sky (2012)"
+            },
+            {
+                "id": "68#27",
+                "title": "#27",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidql5nw2cq3kkozmousqrb34roy2ldn25j4cppu4isvci6vikegcq",
+                "size": "100KB",
+                "date": "24/11/26",
+                "caption": "The Hound Of The Baskervilles (1939)"
+            },
+            {
+                "id": "68#28",
+                "title": "#28",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreicihlt774by2oh45mhvsraq3qb37tr3cg7maqx45ycemhldtps6mi",
+                "size": "88KB",
+                "date": "25/11/26",
+                "caption": "Homicidal (1961)"
             }
         ],
         "Future_Shocks": [
@@ -9319,6 +9335,14 @@ const database = {
                 "size": "139KB",
                 "date": "29/10/26",
                 "caption": "Pink Floyd, The Wall (1982)"
+            },
+            {
+                "id": "56#07",
+                "title": "#07",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidv7t6ebb7njbjoxdzowplvigakojrkuayzryha2ahodoh5ytlnka",
+                "size": "177KB",
+                "date": "27/11/26",
+                "caption": "Xanadu (1980)"
             }
         ],
         "Mytho-Litho": [
@@ -9429,6 +9453,14 @@ const database = {
                 "size": "91KB",
                 "date": "24/10/26",
                 "caption": "Harlequin (1980)"
+            },
+            {
+                "id": "39#10",
+                "title": "#10",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihnzhvjfnjomsbtji3gthx4robiinrdih67jofuydlcp2mjn5dyei",
+                "size": "102KB",
+                "date": "24/11/26",
+                "caption": "Razorback (1984)"
             },
             {
                 "id": "39#FC",
@@ -9555,6 +9587,14 @@ const database = {
                 "size": "159KB",
                 "date": "27/10/26",
                 "caption": "The New Barbarians (1983)"
+            },
+            {
+                "id": "42#09",
+                "title": "#09",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreie642dt2zplpz7y4hfuqo5auzryvkc3woeeto3yx2m65qc4xtwm6e",
+                "size": "131KB",
+                "date": "25/11/26",
+                "caption": "The Mighty Peking Man (1977)"
             },
             {
                 "id": "42#M4",
@@ -9791,6 +9831,14 @@ const database = {
                 "size": "115KB",
                 "date": "29/10/26",
                 "caption": "The Goonies (1985)"
+            },
+            {
+                "id": "49#08",
+                "title": "#08",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiesk5i7ch56cxl5htky25qnvytbrswhmvnnq3zrnnc7rxvqieuthi",
+                "size": "51KB",
+                "date": "28/11/26",
+                "caption": "Krull (1983)"
             },
             {
                 "id": "49#FC",
@@ -10445,6 +10493,46 @@ const database = {
                 "size": "148KB",
                 "date": "22/11/26",
                 "caption": "Max Is The Head Vampire!"
+            },
+            {
+                "id": "73#23",
+                "title": "#23",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidf43vyahep3o5h5luqdjw2blwxwf64ecedimwepkboavshsq4i7e",
+                "size": "140KB",
+                "date": "24/11/26",
+                "caption": "Grandpa's Special Delivery!"
+            },
+            {
+                "id": "73#24",
+                "title": "#24",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibaptlxqxp4oewaeao2l7tjipatktuguztohrfudcgr2izqsgjvhi",
+                "size": "146KB",
+                "date": "25/11/26",
+                "caption": "..All The Damn Vampires!"
+            },
+            {
+                "id": "73#S1",
+                "title": "#S1",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiadnhs7sqeckaxtcfnfofi36avktapg2xjdxmkt7lylpve4srysbu",
+                "size": "140KB",
+                "date": "25/11/26",
+                "caption": "David's Blood Wine Bottle"
+            },
+            {
+                "id": "73#S2",
+                "title": "#S2",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifzwsu5u2426mab5neb7vk5oxah5bznvchnkwulyboa6uphymgdqi",
+                "size": "133KB",
+                "date": "26/11/26",
+                "caption": "Murder Capital Of The World"
+            },
+            {
+                "id": "73#S3",
+                "title": "#S3",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihsnugj4wya6zurhi33v3irbefsd5tlv5jilpmvuxmwg3agdjff2m",
+                "size": "147KB",
+                "date": "28/11/26",
+                "caption": "The Frog Brothers"
             }
         ],
         "Ultimate_Series": [
@@ -10781,6 +10869,14 @@ const database = {
                 "size": "125KB",
                 "date": "28/10/26",
                 "caption": "Anaconda (1997)"
+            },
+            {
+                "id": "43#18",
+                "title": "#18",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid5irdemnr7z6pjmoqjux2bbajp5uju67fzcryljjoq2usqw2nba4",
+                "size": "131KB",
+                "date": "26/11/26",
+                "caption": "Humanoids From The Deep (1980)"
             },
             {
                 "id": "43#ESE",
