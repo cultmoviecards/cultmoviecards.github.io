@@ -9669,6 +9669,14 @@ const database = {
                 "size": "170KB",
                 "date": "30/10/26",
                 "caption": "The Magic Blade (1976)"
+            },
+            {
+                "id": "55#08",
+                "title": "#08",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiellkllsti5dep7kb27r5jowqrqywpcbohhiqvqhawycdlqrc3btm",
+                "size": "191KB",
+                "date": "29/11/26",
+                "caption": "The Kid With The Golden Arm (1979)"
             }
         ],
         "Single Scoops": [
@@ -10533,6 +10541,22 @@ const database = {
                 "size": "147KB",
                 "date": "28/11/26",
                 "caption": "The Frog Brothers"
+            },
+            {
+                "id": "73#S4",
+                "title": "#S4",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid7lldvgtplenzu6ek72sz7ko5uzpmc6srlhfsachplf7dihvqm5u",
+                "size": "149KB",
+                "date": "29/11/26",
+                "caption": "Kiefer Sutherland as 'David'"
+            },
+            {
+                "id": "73#S5",
+                "title": "#S5",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidx5xh6f2nzqlaytawcypxgccmue4uy7iocgiujiemllywihrz6ki",
+                "size": "140KB",
+                "date": "29/11/26",
+                "caption": "Behind The Scenes"
             }
         ],
         "Ultimate_Series": [
