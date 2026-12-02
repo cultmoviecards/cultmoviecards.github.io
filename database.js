@@ -4335,6 +4335,264 @@ const database = {
                 "caption": "Tony Scott, Director"
             }
         ],
+        "The_Lost_Boys": [
+            {
+                "id": "73#WW",
+                "title": "#WW",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidbhismcjpauyes6bpbctmpymf2hoqjlqonm6xehl7xegivtyxyxm",
+                "size": "216KB",
+                "date": "31/10/26",
+                "caption": "Wax Wrapper, 'The Lost Boys'"
+            },
+            {
+                "id": "73#T1",
+                "title": "#T1",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreie4t5yhwonyigzdrnpzdrofqkbp7i25vyk4ouno22a4dhizxve4ny",
+                "size": "123KB",
+                "date": "01/11/26",
+                "caption": "Title Card, 'The Lost Boys'"
+            },
+            {
+                "id": "73#01",
+                "title": "#01",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreianmovqer6nwrlssea7rdzylfl2fftwazjdqxpnc6knyj3tsgtyme",
+                "size": "147KB",
+                "date": "01/11/26",
+                "caption": "Okay Boys.. Let's Go."
+            },
+            {
+                "id": "73#02",
+                "title": "#02",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiasggchlhnrdnxxxucvhdvflk37ctlhxzri7a5gumtyr7wfa2nney",
+                "size": "159KB",
+                "date": "02/11/26",
+                "caption": "Santa Carla Boardwalk"
+            },
+            {
+                "id": "73#03",
+                "title": "#03",
+                "file": "https://i.postimg.cc/RCk561xp/3.gif",
+                "size": "13MB",
+                "date": "03/11/26",
+                "caption": "I Still Believe!"
+            },
+            {
+                "id": "73#04",
+                "title": "#04",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiakswgl5ua3jgj3zsibvm37s2e63vifeemogqyhmdvn3aytt2pdw4",
+                "size": "170KB",
+                "date": "04/11/26",
+                "caption": "The 'Missing' Poster Wall"
+            },
+            {
+                "id": "73#05",
+                "title": "#05",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiffrzlamqhscld2ymbxfmm7qcuawmt6f3zpndowbbjjrd7jp5b5bi",
+                "size": "177KB",
+                "date": "05/11/26",
+                "caption": "Take This.. It Could Save Your Life."
+            },
+            {
+                "id": "73#06",
+                "title": "#06",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreib3pv5s42fjhxskdnttvqtoqzrpb7nixdszty433e46kkkdytlls4",
+                "size": "155KB",
+                "date": "06/11/26",
+                "caption": "Michael Goes For A Ride.."
+            },
+            {
+                "id": "73#07",
+                "title": "#07",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifj6q2lr4rijnffzuboodqi7mtlf6r3np52f5ftq4f5xe7buvzysm",
+                "size": "171KB",
+                "date": "07/11/26",
+                "caption": "..How Do They Taste?"
+            },
+            {
+                "id": "73#08",
+                "title": "#08",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreia22bc4pu3gxnwoh36ul4ammm6mr6mcj3jhhfg7ytzlslgpfpajma",
+                "size": "164KB",
+                "date": "09/11/26",
+                "caption": "Michael Drinks The Blood Wine.."
+            },
+            {
+                "id": "73#09",
+                "title": "#09",
+                "file": "https://i.postimg.cc/xT2pV62L/9.gif",
+                "size": "2MB",
+                "date": "09/11/26",
+                "caption": "You Are One Of Us, Michael!"
+            },
+            {
+                "id": "73#10",
+                "title": "#10",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreif5lnhhh5b54mp4t3ngo6we5tgzv7n5nugqwko62owsmopflxx6xi",
+                "size": "147KB",
+                "date": "11/11/26",
+                "caption": "..A Goddamn Shit-Sucking Vampire!"
+            },
+            {
+                "id": "73#11",
+                "title": "#11",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiayktrq4lvdfqk3cae6cv7vigvuyrhxic3v7ip7yp6s42lbfcdtdm",
+                "size": "146KB",
+                "date": "12/11/26",
+                "caption": "Michael Floats At The Window.."
+            },
+            {
+                "id": "73#12",
+                "title": "#12",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibgxqqzmgpqit3ayvjfl7o2q2ky2psacl53w4zwizhdnlmpg4hwfi",
+                "size": "149KB",
+                "date": "12/11/26",
+                "caption": "Initiation's Over, Michael!"
+            },
+            {
+                "id": "73#13",
+                "title": "#13",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiamzo7m4a2apulrbwfdqvmz6il2orgkz5oxu6xo6xpmo4lw7cm6hi",
+                "size": "152KB",
+                "date": "14/11/26",
+                "caption": "David Bites A Surf Nazi!"
+            },
+            {
+                "id": "73#14",
+                "title": "#14",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidnsyg5p4o44wgksejrafu4h2a7rsj3u3oerryj5aay2xpwipwodm",
+                "size": "162KB",
+                "date": "15/11/26",
+                "caption": "Now You Know What We Are.."
+            },
+            {
+                "id": "73#15",
+                "title": "#15",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigz3s2mbhwwsyqyedefrrvm7pzlsjt53i662e3af5uzu5xb3rukau",
+                "size": "183KB",
+                "date": "16/11/26",
+                "caption": "Frog Brothers To The Rescue!"
+            },
+            {
+                "id": "73#16",
+                "title": "#16",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreia3xbul7na3wmj5ji4fqc6swxj5wt6llntejh5yzcfjalqiveayxu",
+                "size": "172KB",
+                "date": "17/11/26",
+                "caption": "Holy Shit! Vampire Hotel!"
+            },
+            {
+                "id": "73#17",
+                "title": "#17",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreif6dc7n4ltzx2ls4b4foclmrkc7mndcu5otx5ioefm26dsiyxecya",
+                "size": "142KB",
+                "date": "18/11/26",
+                "caption": "You're Dead Meat!!"
+            },
+            {
+                "id": "73#18",
+                "title": "#18",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigpjktt2jtvswx7vqiuu2zajq4z5x6xgpvshj2s2pq75heqborqz4",
+                "size": "166KB",
+                "date": "18/11/26",
+                "caption": "You Killed Marko!"
+            },
+            {
+                "id": "73#19",
+                "title": "#19",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid4qmlriidgbcxt7m5635zzzpyqqerkhbza2pk3l34sx4ln3cctfe",
+                "size": "157KB",
+                "date": "19/11/26",
+                "caption": "Death By Stereo!"
+            },
+            {
+                "id": "73#20",
+                "title": "#20",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreie6hnokxekqbql662g6w7px6pkpq77lktf67mlkiby65fzt7aoo6m",
+                "size": "142KB",
+                "date": "22/11/26",
+                "caption": "The Attack Of Eddie Munster!"
+            },
+            {
+                "id": "73#21",
+                "title": "#21",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiacv7oof4dtditysjdfi72n37imcu3w6q2xegqfuarfq5cbuygeia",
+                "size": "136KB",
+                "date": "22/11/26",
+                "caption": "I Tried To Make You Immortal.."
+            },
+            {
+                "id": "73#22",
+                "title": "#22",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidyw6ekzbrna2yohwpxd54fxwta7lyukyzyl6muwbnsh3uhj6acra",
+                "size": "148KB",
+                "date": "22/11/26",
+                "caption": "Max Is The Head Vampire!"
+            },
+            {
+                "id": "73#23",
+                "title": "#23",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidf43vyahep3o5h5luqdjw2blwxwf64ecedimwepkboavshsq4i7e",
+                "size": "140KB",
+                "date": "24/11/26",
+                "caption": "Grandpa's Special Delivery!"
+            },
+            {
+                "id": "73#24",
+                "title": "#24",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibaptlxqxp4oewaeao2l7tjipatktuguztohrfudcgr2izqsgjvhi",
+                "size": "146KB",
+                "date": "25/11/26",
+                "caption": "..All The Damn Vampires!"
+            },
+            {
+                "id": "73#S1",
+                "title": "#S1",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiadnhs7sqeckaxtcfnfofi36avktapg2xjdxmkt7lylpve4srysbu",
+                "size": "140KB",
+                "date": "25/11/26",
+                "caption": "David's Blood Wine Bottle"
+            },
+            {
+                "id": "73#S2",
+                "title": "#S2",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifzwsu5u2426mab5neb7vk5oxah5bznvchnkwulyboa6uphymgdqi",
+                "size": "133KB",
+                "date": "26/11/26",
+                "caption": "Murder Capital Of The World"
+            },
+            {
+                "id": "73#S3",
+                "title": "#S3",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihsnugj4wya6zurhi33v3irbefsd5tlv5jilpmvuxmwg3agdjff2m",
+                "size": "147KB",
+                "date": "28/11/26",
+                "caption": "The Frog Brothers"
+            },
+            {
+                "id": "73#S4",
+                "title": "#S4",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid7lldvgtplenzu6ek72sz7ko5uzpmc6srlhfsachplf7dihvqm5u",
+                "size": "149KB",
+                "date": "29/11/26",
+                "caption": "Kiefer Sutherland as 'David'"
+            },
+            {
+                "id": "73#S5",
+                "title": "#S5",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidx5xh6f2nzqlaytawcypxgccmue4uy7iocgiujiemllywihrz6ki",
+                "size": "140KB",
+                "date": "29/11/26",
+                "caption": "Behind The Scenes"
+            },
+            {
+                "id": "73#S6",
+                "title": "#S6",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihtchmetv7f64hienrg2jf273pa7nnccllmnuvzv3mhbohkfgbdqq",
+                "size": "146KB",
+                "date": "30/11/26",
+                "caption": "Joel Schumacher, Director"
+            }
+        ],
         "The_Ninth_Configuration": [
             {
                 "id": "02#T1",
@@ -6263,6 +6521,32 @@ const database = {
                 "size": "78KB",
                 "date": "01/11/26",
                 "caption": "The Innocents (1961)"
+            },
+            {
+                "id": "71#03",
+                "title": "#03",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreieinyi7iel765vn6bgm6vmxa6yhbs7vsb5sq4mxnht22rbtckpura",
+                "size": "107KB",
+                "date": "01/12/26",
+                "caption": "Eyes Without A Face (1960)"
+            }
+        ],
+        "Advent_Calendar_2026": [
+            {
+                "id": "78#01",
+                "title": "#01",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiew26xn4c4ngwuzoszb23rp4vhkklpgpyzkj3pire5um7f55kbt4y",
+                "size": "160KB",
+                "date": "01/12/26",
+                "caption": "Ninja Terminator (1985)"
+            },
+            {
+                "id": "78#02",
+                "title": "#02",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihj6kmg23vweubx6w4h3l6zyqrctgescadftpwvjtrrwktbt55fdq",
+                "size": "154KB",
+                "date": "02/12/26",
+                "caption": "Phantasm (1979)"
             }
         ],
         "B-Movie_Bangers": [
@@ -6933,6 +7217,14 @@ const database = {
                 "size": "196KB",
                 "date": "11/11/26",
                 "caption": "Stacy Keach as Col. Vincent Kane (1980)"
+            },
+            {
+                "id": "21#RIP9",
+                "title": "#RIP9",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreido3e6vvtpcxkopfovao7io47f5zqqbp4blsckhmlizgsu6fudmnq",
+                "size": "157KB",
+                "date": "01/12/26",
+                "caption": "Michael Caine as Jack Carter (1971)"
             }
         ],
         "Cultoons": [
@@ -7631,6 +7923,22 @@ const database = {
                 "size": "88KB",
                 "date": "25/11/26",
                 "caption": "Homicidal (1961)"
+            },
+            {
+                "id": "68#29",
+                "title": "#29",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiamyvn6jmxsrwplvcywu3uxxsrn2ogz544rxcipow7mv2jirsayi4",
+                "size": "120KB",
+                "date": "30/11/26",
+                "caption": "Green Room (2015)"
+            },
+            {
+                "id": "68#30",
+                "title": "#30",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihf5glausp3yfrsncqhckho3rbqzxhh6vggm3wwqwhctvr2crfyku",
+                "size": "122KB",
+                "date": "01/12/26",
+                "caption": "Deathtrap (1982)"
             }
         ],
         "Future_Shocks": [
@@ -9679,6 +9987,32 @@ const database = {
                 "caption": "The Kid With The Golden Arm (1979)"
             }
         ],
+        "Silent_Night_Deadly_Night": [
+            {
+                "id": "77#WW",
+                "title": "#WW",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidqnwtgmoqu5zrrtwq5m54b47fn57gl7gdpi7qseq2nrvpyelz4c4",
+                "size": "210KB",
+                "date": "30/11/26",
+                "caption": "Wax Wrapper, 'Silent Night, Deadly Night'"
+            },
+            {
+                "id": "77#T1",
+                "title": "#T1",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreierm5scxzudun3ivupnke2osmaieoje5bobw3qlsbfclzhtjiprhq",
+                "size": "93KB",
+                "date": "01/12/26",
+                "caption": "Title Card, 'Silent Night, Deadly Night'"
+            },
+            {
+                "id": "77#01",
+                "title": "#01",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiggk7ryhk4mpcq6opym2muoba3oqbvmf6m7o3e4kgbyhlxvccr2h4",
+                "size": "135KB",
+                "date": "01/12/26",
+                "caption": "All The Naughty Ones.. He Punishes!!"
+            }
+        ],
         "Single Scoops": [
             {
                 "id": "48#01",
@@ -10307,256 +10641,6 @@ const database = {
                 "size": "147KB",
                 "date": "19/11/26",
                 "caption": "Billy Drake, Sleazy Rider"
-            }
-        ],
-        "The_Lost_Boys": [
-            {
-                "id": "73#WW",
-                "title": "#WW",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidbhismcjpauyes6bpbctmpymf2hoqjlqonm6xehl7xegivtyxyxm",
-                "size": "216KB",
-                "date": "31/10/26",
-                "caption": "Wax Wrapper, 'The Lost Boys'"
-            },
-            {
-                "id": "73#T1",
-                "title": "#T1",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreie4t5yhwonyigzdrnpzdrofqkbp7i25vyk4ouno22a4dhizxve4ny",
-                "size": "123KB",
-                "date": "01/11/26",
-                "caption": "Title Card, 'The Lost Boys'"
-            },
-            {
-                "id": "73#01",
-                "title": "#01",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreianmovqer6nwrlssea7rdzylfl2fftwazjdqxpnc6knyj3tsgtyme",
-                "size": "147KB",
-                "date": "01/11/26",
-                "caption": "Okay Boys.. Let's Go."
-            },
-            {
-                "id": "73#02",
-                "title": "#02",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiasggchlhnrdnxxxucvhdvflk37ctlhxzri7a5gumtyr7wfa2nney",
-                "size": "159KB",
-                "date": "02/11/26",
-                "caption": "Santa Carla Boardwalk"
-            },
-            {
-                "id": "73#03",
-                "title": "#03",
-                "file": "https://i.postimg.cc/RCk561xp/3.gif",
-                "size": "13MB",
-                "date": "03/11/26",
-                "caption": "I Still Believe!"
-            },
-            {
-                "id": "73#04",
-                "title": "#04",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiakswgl5ua3jgj3zsibvm37s2e63vifeemogqyhmdvn3aytt2pdw4",
-                "size": "170KB",
-                "date": "04/11/26",
-                "caption": "The 'Missing' Poster Wall"
-            },
-            {
-                "id": "73#05",
-                "title": "#05",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiffrzlamqhscld2ymbxfmm7qcuawmt6f3zpndowbbjjrd7jp5b5bi",
-                "size": "177KB",
-                "date": "05/11/26",
-                "caption": "Take This.. It Could Save Your Life."
-            },
-            {
-                "id": "73#06",
-                "title": "#06",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreib3pv5s42fjhxskdnttvqtoqzrpb7nixdszty433e46kkkdytlls4",
-                "size": "155KB",
-                "date": "06/11/26",
-                "caption": "Michael Goes For A Ride.."
-            },
-            {
-                "id": "73#07",
-                "title": "#07",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifj6q2lr4rijnffzuboodqi7mtlf6r3np52f5ftq4f5xe7buvzysm",
-                "size": "171KB",
-                "date": "07/11/26",
-                "caption": "..How Do They Taste?"
-            },
-            {
-                "id": "73#08",
-                "title": "#08",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreia22bc4pu3gxnwoh36ul4ammm6mr6mcj3jhhfg7ytzlslgpfpajma",
-                "size": "164KB",
-                "date": "09/11/26",
-                "caption": "Michael Drinks The Blood Wine.."
-            },
-            {
-                "id": "73#09",
-                "title": "#09",
-                "file": "https://i.postimg.cc/xT2pV62L/9.gif",
-                "size": "2MB",
-                "date": "09/11/26",
-                "caption": "You Are One Of Us, Michael!"
-            },
-            {
-                "id": "73#10",
-                "title": "#10",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreif5lnhhh5b54mp4t3ngo6we5tgzv7n5nugqwko62owsmopflxx6xi",
-                "size": "147KB",
-                "date": "11/11/26",
-                "caption": "..A Goddamn Shit-Sucking Vampire!"
-            },
-            {
-                "id": "73#11",
-                "title": "#11",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiayktrq4lvdfqk3cae6cv7vigvuyrhxic3v7ip7yp6s42lbfcdtdm",
-                "size": "146KB",
-                "date": "12/11/26",
-                "caption": "Michael Floats At The Window.."
-            },
-            {
-                "id": "73#12",
-                "title": "#12",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibgxqqzmgpqit3ayvjfl7o2q2ky2psacl53w4zwizhdnlmpg4hwfi",
-                "size": "149KB",
-                "date": "12/11/26",
-                "caption": "Initiation's Over, Michael!"
-            },
-            {
-                "id": "73#13",
-                "title": "#13",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiamzo7m4a2apulrbwfdqvmz6il2orgkz5oxu6xo6xpmo4lw7cm6hi",
-                "size": "152KB",
-                "date": "14/11/26",
-                "caption": "David Bites A Surf Nazi!"
-            },
-            {
-                "id": "73#14",
-                "title": "#14",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidnsyg5p4o44wgksejrafu4h2a7rsj3u3oerryj5aay2xpwipwodm",
-                "size": "162KB",
-                "date": "15/11/26",
-                "caption": "Now You Know What We Are.."
-            },
-            {
-                "id": "73#15",
-                "title": "#15",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigz3s2mbhwwsyqyedefrrvm7pzlsjt53i662e3af5uzu5xb3rukau",
-                "size": "183KB",
-                "date": "16/11/26",
-                "caption": "Frog Brothers To The Rescue!"
-            },
-            {
-                "id": "73#16",
-                "title": "#16",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreia3xbul7na3wmj5ji4fqc6swxj5wt6llntejh5yzcfjalqiveayxu",
-                "size": "172KB",
-                "date": "17/11/26",
-                "caption": "Holy Shit! Vampire Hotel!"
-            },
-            {
-                "id": "73#17",
-                "title": "#17",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreif6dc7n4ltzx2ls4b4foclmrkc7mndcu5otx5ioefm26dsiyxecya",
-                "size": "142KB",
-                "date": "18/11/26",
-                "caption": "You're Dead Meat!!"
-            },
-            {
-                "id": "73#18",
-                "title": "#18",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigpjktt2jtvswx7vqiuu2zajq4z5x6xgpvshj2s2pq75heqborqz4",
-                "size": "166KB",
-                "date": "18/11/26",
-                "caption": "You Killed Marko!"
-            },
-            {
-                "id": "73#19",
-                "title": "#19",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid4qmlriidgbcxt7m5635zzzpyqqerkhbza2pk3l34sx4ln3cctfe",
-                "size": "157KB",
-                "date": "19/11/26",
-                "caption": "Death By Stereo!"
-            },
-            {
-                "id": "73#20",
-                "title": "#20",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreie6hnokxekqbql662g6w7px6pkpq77lktf67mlkiby65fzt7aoo6m",
-                "size": "142KB",
-                "date": "22/11/26",
-                "caption": "The Attack Of Eddie Munster!"
-            },
-            {
-                "id": "73#21",
-                "title": "#21",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiacv7oof4dtditysjdfi72n37imcu3w6q2xegqfuarfq5cbuygeia",
-                "size": "136KB",
-                "date": "22/11/26",
-                "caption": "I Tried To Make You Immortal.."
-            },
-            {
-                "id": "73#22",
-                "title": "#22",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidyw6ekzbrna2yohwpxd54fxwta7lyukyzyl6muwbnsh3uhj6acra",
-                "size": "148KB",
-                "date": "22/11/26",
-                "caption": "Max Is The Head Vampire!"
-            },
-            {
-                "id": "73#23",
-                "title": "#23",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidf43vyahep3o5h5luqdjw2blwxwf64ecedimwepkboavshsq4i7e",
-                "size": "140KB",
-                "date": "24/11/26",
-                "caption": "Grandpa's Special Delivery!"
-            },
-            {
-                "id": "73#24",
-                "title": "#24",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibaptlxqxp4oewaeao2l7tjipatktuguztohrfudcgr2izqsgjvhi",
-                "size": "146KB",
-                "date": "25/11/26",
-                "caption": "..All The Damn Vampires!"
-            },
-            {
-                "id": "73#S1",
-                "title": "#S1",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiadnhs7sqeckaxtcfnfofi36avktapg2xjdxmkt7lylpve4srysbu",
-                "size": "140KB",
-                "date": "25/11/26",
-                "caption": "David's Blood Wine Bottle"
-            },
-            {
-                "id": "73#S2",
-                "title": "#S2",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifzwsu5u2426mab5neb7vk5oxah5bznvchnkwulyboa6uphymgdqi",
-                "size": "133KB",
-                "date": "26/11/26",
-                "caption": "Murder Capital Of The World"
-            },
-            {
-                "id": "73#S3",
-                "title": "#S3",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihsnugj4wya6zurhi33v3irbefsd5tlv5jilpmvuxmwg3agdjff2m",
-                "size": "147KB",
-                "date": "28/11/26",
-                "caption": "The Frog Brothers"
-            },
-            {
-                "id": "73#S4",
-                "title": "#S4",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid7lldvgtplenzu6ek72sz7ko5uzpmc6srlhfsachplf7dihvqm5u",
-                "size": "149KB",
-                "date": "29/11/26",
-                "caption": "Kiefer Sutherland as 'David'"
-            },
-            {
-                "id": "73#S5",
-                "title": "#S5",
-                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidx5xh6f2nzqlaytawcypxgccmue4uy7iocgiujiemllywihrz6ki",
-                "size": "140KB",
-                "date": "29/11/26",
-                "caption": "Behind The Scenes"
             }
         ],
         "Ultimate_Series": [
