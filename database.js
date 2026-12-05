@@ -6547,6 +6547,22 @@ const database = {
                 "size": "154KB",
                 "date": "02/12/26",
                 "caption": "Phantasm (1979)"
+            },
+            {
+                "id": "78#03",
+                "title": "#03",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreic6bsswwvrdgpmpjy62qnmmrfq4ns2nbxp766haat6ernkinik5vu",
+                "size": "142KB",
+                "date": "03/12/26",
+                "caption": "Godzilla Vs. Mechagodzilla (1974)"
+            },
+            {
+                "id": "78#04",
+                "title": "#04",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreicyazqnybwdk4eyisdga64zo3tl2dzjgkbdgtn5sb5yi7yp7vergq",
+                "size": "137KB",
+                "date": "04/12/26",
+                "caption": "Basket Case (1981)"
             }
         ],
         "B-Movie_Bangers": [
@@ -6843,6 +6859,14 @@ const database = {
                 "size": "67KB",
                 "date": "03/11/26",
                 "caption": "Robocop (1987)"
+            },
+            {
+                "id": "19#09",
+                "title": "#09",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreia4xd74lpidglullfb3rot7yb5li4rgs45jbrzehvcwsietrllovq",
+                "size": "59KB",
+                "date": "03/12/26",
+                "caption": "Maniac Cop 2 (1990)"
             }
         ],
         "Cult_Carnage": [
@@ -6997,6 +7021,14 @@ const database = {
                 "size": "80KB",
                 "date": "14/11/26",
                 "caption": "The Car (1977)"
+            },
+            {
+                "id": "20#20",
+                "title": "#20",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifyw4dbjzjnn3swxwsmhfqqt3b4vntypntcrr2d4uf7rfgj6v4a64",
+                "size": "103KB",
+                "date": "04/12/26",
+                "caption": "Mad Max (1977)"
             },
             {
                 "id": "20#2FC",
@@ -10011,6 +10043,22 @@ const database = {
                 "size": "135KB",
                 "date": "01/12/26",
                 "caption": "All The Naughty Ones.. He Punishes!!"
+            },
+            {
+                "id": "77#02",
+                "title": "#02",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiagm3mkgzlzhh4rcmeabbry7gpsykwdelhqpilajldlogkbz2n5xi",
+                "size": "84KB",
+                "date": "02/12/26",
+                "caption": "Santa's Car Breaks Down On The Road.."
+            },
+            {
+                "id": "77#03",
+                "title": "#03",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibbdqlyrw4k3arvqna675ekz44na2md2qfc5jeiev7jtfmgzsqrbq",
+                "size": "92KB",
+                "date": "04/12/26",
+                "caption": "Where Are You, You Little Bastard!"
             }
         ],
         "Single Scoops": [
@@ -10641,6 +10689,54 @@ const database = {
                 "size": "147KB",
                 "date": "19/11/26",
                 "caption": "Billy Drake, Sleazy Rider"
+            },
+            {
+                "id": "64#48",
+                "title": "#48",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreib5ryo3t42qzggmjmbgbzmo4kcwn4aqkpwftymrzogssevidy4x5y",
+                "size": "137KB",
+                "date": "03/12/26",
+                "caption": "Margaret, No Library Card"
+            },
+            {
+                "id": "64#49",
+                "title": "#49",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigbzwgmhl7cxmdydqurnv4d6d7utrqq3qetr7ohqud5fiuerpo5aq",
+                "size": "152KB",
+                "date": "03/12/26",
+                "caption": "April & June, Terrible Twins"
+            },
+            {
+                "id": "64#50",
+                "title": "#50",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigsg5kxzr5smcibjzrpb5gwdfj6eevoxmvn27jjphrrzhnzd7ydmi",
+                "size": "149KB",
+                "date": "03/12/26",
+                "caption": "Joseph Renfield, Puppetmaster"
+            },
+            {
+                "id": "64#51",
+                "title": "#51",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifw2q3skgpu5xflj7uyxi7nbvw7c73sn6xszy5jbhc4z5altyweru",
+                "size": "158KB",
+                "date": "03/12/26",
+                "caption": "Lokai, A Wolf In Denial"
+            },
+            {
+                "id": "64#52",
+                "title": "#52",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid4tofmcjgn6pgobxg6fsxtpouqao7m6mvpr2ssrwpffxo4jkwhp4",
+                "size": "141KB",
+                "date": "03/12/26",
+                "caption": "Cynthia, Punch Spiker"
+            },
+            {
+                "id": "64#53",
+                "title": "#53",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreig5nutrb4gszjoxxaxxku6jfcz2zhtyndbwrzcca7xem5uv3on4ky",
+                "size": "153KB",
+                "date": "03/12/26",
+                "caption": "Winona Brackett, Shotgun Bride"
             }
         ],
         "Ultimate_Series": [
@@ -10781,6 +10877,14 @@ const database = {
                 "size": "135KB",
                 "date": "02/11/26",
                 "caption": "House On Haunted Hill (1958)"
+            },
+            {
+                "id": "63#07",
+                "title": "#07",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiffomxpqb3c4fnqvxritu5uf54v7kelxhsfhmq3geordqffwztssq",
+                "size": "103KB",
+                "date": "03/12/26",
+                "caption": "The Tingler (1959)"
             }
         ],
         "Void_Wars": [
