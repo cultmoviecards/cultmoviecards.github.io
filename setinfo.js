@@ -2,6 +2,7 @@
 const setInfo = {
     "50S_CULT_CLASSICS": "A trip back to the golden age of sci-fi and creature features. This set celebrates the imagination, charm and occasional madness of 1950s cult cinema.",
     "60S_CULT_CHILLERS": "Gothic dread, creeping shadows and slow-burn terror. This set revisits the cult chillers of the 1960s, when ghosts, witches and madness did their work through atmosphere and suggestion.",
+    "ADVENT_CALENDAR_2026": "The official CMC Advent Calendar 2026 features our 31 most popular cards from 2026, and there's more than a few surprises!",
     "BANNED": "Too shocking, too controversial or simply too strange. This set brings together films that pushed boundaries and earned their place on the wrong side of approval.",
     "BATTLE_BEYOND_THE_STARS": "Space battles, rogue heroes and intergalactic adventure take centre stage in this sci-fi spectacle packed with action, ambition and classic cult charm.",
     "BD": "BD earned a Mythic Bubblegum card and sat on it for a while, basking in the pinky glow.. then they traded it in for this magnificent bastard of a card!",
@@ -69,6 +70,7 @@ const setInfo = {
     "SHAWS_RIDLER": "Deciphered and shared the PIN code to get into the CMC vault as part of a competition, this Mythic Bubblegum card winner exchanged theirs for a spicy gothic vampire card!",
     "SHAW_BROTHERS_SERIES": "Flying fists, killer venoms and masters of the deadly blade. This set honours the Shaw Brothers studio and the kung-fu classics that shaped a genre.",
     "SIEVETRONIX": "Winner of 'half' of the CMC This Is Spinal Tap 'Pap' Quiz, Sievetronix almost immediately traded his Mythic Bubblegum card in for this absolute beauty.",
+    "SILENT_NIGHT_DEADLY_NIGHT": "Graphic media labels abound! It's our second community-voted card series featuring the 1984 slasher 'Silent Night, Deadly Night'",
     "SINGLE_SCOOPS": "Some films are so traumatic they can only be endured once. This set collects those unforgettable one-time-only experiences, so you never have to sit through them again.",
     "SLASHERS_SERIES": "Masks, machetes and teens making terrible decisions. This set lines up the killers, the final girls and the bloody blueprints of the slasher boom.",
     "SORCERER": "Four desperate men, two trucks and a payload that could go off at any moment. This set follows Friedkin's sweat-soaked journey through the jungle, one unstable bump at a time.",
