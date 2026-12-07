@@ -6563,6 +6563,22 @@ const database = {
                 "size": "137KB",
                 "date": "04/12/26",
                 "caption": "Basket Case (1981)"
+            },
+            {
+                "id": "78#05",
+                "title": "#05",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihm6yqnpacsc4z5ravpcdk3s54xc2fyn3cycxkcwlr4sqrwyufzuu",
+                "size": "138KB",
+                "date": "05/12/26",
+                "caption": "In The Mouth Of Madness (1994)"
+            },
+            {
+                "id": "78#06",
+                "title": "#06",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigwyrchwociqwl6m5sjy33ylngowlqjpgabwje7larg3b6qif6h2y",
+                "size": "147KB",
+                "date": "06/12/26",
+                "caption": "Ghidorah, The Three-Headed Monster (1964)"
             }
         ],
         "B-Movie_Bangers": [
@@ -7171,6 +7187,14 @@ const database = {
                 "caption": "Donald Pleasence as Dr. Sam Loomis (1981)"
             },
             {
+                "id": "21#15",
+                "title": "#15",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifebddtelekntmibb32ht4hl6g4g4kllh67k6nbjyesuxdl6gnwua",
+                "size": "214KB",
+                "date": "05/12/26",
+                "caption": "Bela Lugosi as Count Dracula (1931)"
+            },
+            {
                 "id": "21#F13",
                 "title": "#F13",
                 "file": "https://i.postimg.cc/Zn7jYQNk/F13-Kane-Hodder.png",
@@ -7371,6 +7395,14 @@ const database = {
                 "size": "151KB",
                 "date": "06/11/26",
                 "caption": "Time Masters (1982)"
+            },
+            {
+                "id": "22#15",
+                "title": "#15",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigxxk3rxnyrk3w3lvkvc5jbsvgjldeyadj5gfl3w5qsxue5fojx54",
+                "size": "101KB",
+                "date": "06/12/26",
+                "caption": "Wicked City (1987)"
             }
         ],
         "David_Lynch_Series": [
@@ -8941,6 +8973,14 @@ const database = {
                 "size": "61KB",
                 "date": "20/10/26",
                 "caption": "Angel Heart (1987)"
+            },
+            {
+                "id": "29#RO",
+                "title": "#RO",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidshewcymmpu3ysm4gjq674gvphbp4sdgxh5hxxqmhirv5c2zyl4y",
+                "size": "61KB",
+                "date": "05/12/26",
+                "caption": "The Sentinel (1977)"
             }
         ],
         "Invaders!": [
@@ -10059,6 +10099,22 @@ const database = {
                 "size": "92KB",
                 "date": "04/12/26",
                 "caption": "Where Are You, You Little Bastard!"
+            },
+            {
+                "id": "77#04",
+                "title": "#04",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreig6wkodlcri2nmeyopnsarjlimol2tv7kkjclts4cptcyzp5pkfha",
+                "size": "101KB",
+                "date": "05/12/26",
+                "caption": "Billy Hides From The Killer.."
+            },
+            {
+                "id": "77#05",
+                "title": "#05",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihbtjjrw3wwz5ers74a2eovxrjp66v3hhttrknjf4ptyntxet6rvu",
+                "size": "72KB",
+                "date": "06/12/26",
+                "caption": "Explain This, William."
             }
         ],
         "Single Scoops": [
