@@ -8069,6 +8069,16 @@ const database = {
                 "caption": "Life (2017)"
             }
         ],
+        "Fright_Club_Features_VII": [
+            {
+                "id": "79#01",
+                "title": "#01",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibef7sttfxloobyapfu67r32z6d2rzvi2b6xov4jv5z77vfg7e4ji",
+                "size": "172KB",
+                "date": "08/12/26",
+                "caption": "Catacombs (2007)"
+            }
+        ],
         "Future_Shocks": [
             {
                 "id": "26#01",
