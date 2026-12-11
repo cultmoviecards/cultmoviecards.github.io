@@ -6579,6 +6579,38 @@ const database = {
                 "size": "147KB",
                 "date": "06/12/26",
                 "caption": "Ghidorah, The Three-Headed Monster (1964)"
+            },
+            {
+                "id": "78#07",
+                "title": "#07",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibjy3t3aqkxii3wqnu25zoidyt6cxfwzcxi657t2jhhqnavh53sae",
+                "size": "144KB",
+                "date": "07/12/26",
+                "caption": "Eraserhead (1977)"
+            },
+            {
+                "id": "78#08",
+                "title": "#08",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiftfzbo4dmnrlarbnfgdkpyurngc32c62dtxauudgrj3fkof47tzi",
+                "size": "136KB",
+                "date": "08/12/26",
+                "caption": "Gorgo (1961)"
+            },
+            {
+                "id": "78#09",
+                "title": "#09",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigfmwdqhjkfw5tzasuaoynysccghvpwqzh4kbpfpkwqavspmynnnu",
+                "size": "140KB",
+                "date": "09/12/26",
+                "caption": "The Rocky Horror Picture Show (1975)"
+            },
+            {
+                "id": "78#10",
+                "title": "#10",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreicls4djumqjlnjbxh27hns3klhsuopkwafghwynbel36hcb2pjprq",
+                "size": "141KB",
+                "date": "10/12/26",
+                "caption": "Re-Animator (1985)"
             }
         ],
         "B-Movie_Bangers": [
@@ -6597,6 +6629,14 @@ const database = {
                 "size": "111KB",
                 "date": "10/11/26",
                 "caption": "The Big Doll House (1971)"
+            },
+            {
+                "id": "76#03",
+                "title": "#03",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihuwjd4mbuyq4qqmdjpup2i5ey2tyzpp2nzukhhhww2caoj4fvhcm",
+                "size": "115KB",
+                "date": "08/12/26",
+                "caption": "Plan 9 From Outer Space (1957)"
             }
         ],
         "Banned": [
@@ -7403,6 +7443,14 @@ const database = {
                 "size": "101KB",
                 "date": "06/12/26",
                 "caption": "Wicked City (1987)"
+            },
+            {
+                "id": "22#SE",
+                "title": "#SE",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreia7pwvowhcfepp23xiblirbfvzju4cwsj74kggpxbnai6di5j6gy4",
+                "size": "95KB",
+                "date": "08/12/26",
+                "caption": "Sin City (2005)"
             }
         ],
         "David_Lynch_Series": [
@@ -7477,6 +7525,14 @@ const database = {
                 "size": "110KB",
                 "date": "07/11/26",
                 "caption": "Mulholland Drive (2001)"
+            },
+            {
+                "id": "34#10",
+                "title": "#10",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihp2l55lie7nqk6367juwrzdg2plmzbpgw4qzql57rrf3r3vhdzym",
+                "size": "138KB",
+                "date": "07/12/26",
+                "caption": "Inland Empire (2006)"
             },
             {
                 "id": "34#FC",
@@ -8003,6 +8059,14 @@ const database = {
                 "size": "122KB",
                 "date": "01/12/26",
                 "caption": "Deathtrap (1982)"
+            },
+            {
+                "id": "68#31",
+                "title": "#31",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidmjzbgpgb5cn2rvxh3oevipfd254jfr2icopofmbg34grxlokkym",
+                "size": "70KB",
+                "date": "07/12/26",
+                "caption": "Life (2017)"
             }
         ],
         "Future_Shocks": [
@@ -8109,6 +8173,14 @@ const database = {
                 "size": "117KB",
                 "date": "11/11/26",
                 "caption": "Rollerball (1975)"
+            },
+            {
+                "id": "26#14",
+                "title": "#14",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigsejtpirg2qaikvl4y3wolfuttvt3kiwn2722xzc52evm3fx4inq",
+                "size": "110KB",
+                "date": "09/12/26",
+                "caption": "The Omega Man (1971)"
             },
             {
                 "id": "26#FC",
@@ -10115,6 +10187,46 @@ const database = {
                 "size": "72KB",
                 "date": "06/12/26",
                 "caption": "Explain This, William."
+            },
+            {
+                "id": "77#06",
+                "title": "#06",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibvpe5hyrttyx3hq56rhlpmlkg6rvyud2jcyi3owxgasjepl565ri",
+                "size": "94KB",
+                "date": "07/12/26",
+                "caption": "Billy Spies Through The Keyhole.."
+            },
+            {
+                "id": "77#07",
+                "title": "#07",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigy3muf4n72pm72vbvimesengwmywo2sgtz4jlbecg2jzfhmr7aiu",
+                "size": "105KB",
+                "date": "07/12/26",
+                "caption": "YOU FILTHY DEVILS!!"
+            },
+            {
+                "id": "77#08",
+                "title": "#08",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreicy52imeoxcxuuoy6qmqsy33o3fi4yo6ob36nihp7phwq3bibvk7e",
+                "size": "134KB",
+                "date": "08/12/26",
+                "caption": "Santa Claus Arrives At The Store.."
+            },
+            {
+                "id": "77#09",
+                "title": "#09",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidkvbyral2vahsqepjsx2b2e2lrusf7xad4t4ypkobngti33f2kdi",
+                "size": "87KB",
+                "date": "09/12/26",
+                "caption": "..And Billy Has A Flashback!"
+            },
+            {
+                "id": "77#10",
+                "title": "#10",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidfrlpdxhm3mim2ysth4o6r5kalqxxfiadyg7xx3h367i732je2hm",
+                "size": "110KB",
+                "date": "10/12/26",
+                "caption": "Just Remember, Be Jolly!"
             }
         ],
         "Single Scoops": [
@@ -10367,6 +10479,14 @@ const database = {
                 "size": "163KB",
                 "date": "21/11/26",
                 "caption": "Willow MacGregor, The Wicker Man (1973)"
+            },
+            {
+                "id": "58#09",
+                "title": "#09",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiddc2fl2inchwb3ku6khzidsthbrdwujzh44tfg5rofjtknitlboq",
+                "size": "164KB",
+                "date": "10/12/26",
+                "caption": "Walter Sobchak, The Big Lebowski (1998)"
             }
         ],
         "Tales_From_The_Crypt": [
