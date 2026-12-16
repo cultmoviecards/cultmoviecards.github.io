@@ -32,6 +32,7 @@ const setInfo = {
     "FRIGHT_CLUB_FEATURES_IV": "The fourth screening of Fright Club Features pushes things even further. Darker, stranger and packed with moments that refuse to leave your mind.",
     "FRIGHT_CLUB_FEATURES_V": "The fifth instalment of Fright Club, packed with creature features, cursed locations and deep-cut horror. Expect sewer dwellers, giant birds and a whole lot of rubber.",
     "FRIGHT_CLUB_FEATURES_VI": "Fright Club returns for a sixth outing. This set is still growing, so check back for more horror and sci-fi favourites.",
+    "FRIGHT_CLUB_FEATURES_VII": "Fright Club returns for a seventh outing, with the cards dressed up as a hyper-spoof of the 1989 Topps 'TMNT' series. This set has only just begun, so check back for more horror favourites.",
     "FUTURE_SHOCKS": "The future isn’t always bright. This set explores dystopian worlds, advanced tech and the consequences of progress gone wrong.",
     "GARTH_ARIZONA": "Garth Arizona creates a wonderful array of LEGO Kolchak sequences and stories.. they used their Mythic Bubblegum card to bring one of them to life through Faux-Motion!",
     "GIALLO_GELATO": "Stylish, violent and dripping with colour, this set celebrates the unique flair of giallo cinema — mystery, murder and unforgettable visuals.",
