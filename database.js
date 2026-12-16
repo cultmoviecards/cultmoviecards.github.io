@@ -6611,6 +6611,54 @@ const database = {
                 "size": "141KB",
                 "date": "10/12/26",
                 "caption": "Re-Animator (1985)"
+            },
+            {
+                "id": "78#11",
+                "title": "#11",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid5nsj7obcx252d4z4timvzgie4fv62bfo2bckftuq5hupmz2dcgu",
+                "size": "147KB",
+                "date": "11/12/26",
+                "caption": "Pumpkinhead (1988)"
+            },
+            {
+                "id": "78#12",
+                "title": "#12",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreietyufwlpblppuygat53g7ctlb6r3pjsnhaybh2zggjxnjo2lbbrq",
+                "size": "133KB",
+                "date": "12/12/26",
+                "caption": "House On Haunted Hill (1959)"
+            },
+            {
+                "id": "78#13",
+                "title": "#13",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihl3d777k7vx2st4pm355g2pogwtvkqelwxbcbnhxrgybwisldbxm",
+                "size": "143KB",
+                "date": "13/12/26",
+                "caption": "Peeping Tom (1960)"
+            },
+            {
+                "id": "78#14",
+                "title": "#14",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiat7vmyotqhrotcqoas4z3g5wgajgo6vxe4wgmpwewxxc3hl7qg6u",
+                "size": "140KB",
+                "date": "14/12/26",
+                "caption": "Flash Gordon (1980)"
+            },
+            {
+                "id": "78#15",
+                "title": "#15",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihtlh6y4dixe4jut25inf77d44ikiznzluomllz4cy7vcx5xgvovy",
+                "size": "141KB",
+                "date": "15/12/26",
+                "caption": "The Empire Strikes Back (1980)"
+            },
+            {
+                "id": "78#16",
+                "title": "#16",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreig36e3jtxz6ed3y2pcjaoblx7kbu3hgjgkemuqmz7tz2rzcgid4gq",
+                "size": "126KB",
+                "date": "16/12/26",
+                "caption": "The Black Sleep (1956)"
             }
         ],
         "B-Movie_Bangers": [
@@ -8077,6 +8125,14 @@ const database = {
                 "size": "172KB",
                 "date": "08/12/26",
                 "caption": "Catacombs (2007)"
+            },
+            {
+                "id": "79#02",
+                "title": "#02",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiefiolmo3ubjxkddtidllhd5anx3gcj2u2ms6ps547ebh4oaheov4",
+                "size": "150KB",
+                "date": "13/12/26",
+                "caption": "Jack Frost (1997)"
             }
         ],
         "Future_Shocks": [
@@ -8289,6 +8345,14 @@ const database = {
                 "size": "142KB",
                 "date": "11/11/26",
                 "caption": "Tenebrae (1982)"
+            },
+            {
+                "id": "27#13",
+                "title": "#13",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidwllv4lng3h6dfyevkf3tv5mg36blvgn5uut3gohjuusje5avcha",
+                "size": "131KB",
+                "date": "11/12/26",
+                "caption": "The New York Ripper (1982)"
             }
         ],
         "Giant_Retro_Monsters": [
@@ -8621,6 +8685,14 @@ const database = {
                 "size": "61KB",
                 "date": "12/11/26",
                 "caption": "Vampyres (1975)"
+            },
+            {
+                "id": "46#08",
+                "title": "#08",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigkv7e7r2zrjb4qxrc5qz5uxardy6poe2t7s23epb3oxzob5ws7pi",
+                "size": "81KB",
+                "date": "13/12/26",
+                "caption": "The Vampire Lovers (1970)"
             }
         ],
         "H_P_Lovecraft_Series": [
@@ -8835,6 +8907,14 @@ const database = {
                 "size": "91KB",
                 "date": "15/11/26",
                 "caption": "The Two Faces Of Dr. Jekyll (1960)"
+            },
+            {
+                "id": "51#13",
+                "title": "#13",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiaoiprps5h2z33wouep75dtc35svabginhrxnmw2723sj3jhkon7m",
+                "size": "116KB",
+                "date": "15/12/26",
+                "caption": "The Shadow Of The Cat (1961)"
             }
         ],
         "Haunted_Houses": [
@@ -8941,6 +9021,14 @@ const database = {
                 "size": "118KB",
                 "date": "15/11/26",
                 "caption": "The Beyond (1981)"
+            },
+            {
+                "id": "28#14",
+                "title": "#14",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigsqk72f2osp7ozg2izmlndrmmvcdgge2rtzjhqu3cw7x7nqpckl4",
+                "size": "125KB",
+                "date": "15/12/26",
+                "caption": "Black Sabbath (1963)"
             }
         ],
         "Hexy_Beasts": [
@@ -9961,6 +10049,14 @@ const database = {
                 "caption": "The Acid Eaters (1968)"
             },
             {
+                "id": "74#02",
+                "title": "#02",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidksekgutfnw5sarf4ninldemmcucmd7xosepfzym3eu532mva43m",
+                "size": "238KB",
+                "date": "13/12/26",
+                "caption": "House (Hausu) (1977)"
+            },
+            {
                 "id": "74#FC1",
                 "title": "#FC1",
                 "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreib6rvylfmwf6ju2du5hgy6teesufxgl3cvmpid7icovrpsfldoile",
@@ -10237,6 +10333,54 @@ const database = {
                 "size": "110KB",
                 "date": "10/12/26",
                 "caption": "Just Remember, Be Jolly!"
+            },
+            {
+                "id": "77#11",
+                "title": "#11",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifoqgvc2hhd67uzzgpjcdzkxugw7dvgyxfqat2m7cydp422tkppri",
+                "size": "108KB",
+                "date": "11/12/26",
+                "caption": "NAUGHTY!!"
+            },
+            {
+                "id": "77#12",
+                "title": "#12",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiewpum2poowutvda53gpnpxibxcwk3yjrdvqowtfbvpiixz3udbci",
+                "size": "114KB",
+                "date": "12/12/26",
+                "caption": "Punishment Is Necessary, Pamela.."
+            },
+            {
+                "id": "77#13",
+                "title": "#13",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifhhw4ausg7rkjji6p6c3n72czm7ksvg7oyzli3uy4fmtjin2typa",
+                "size": "87KB",
+                "date": "15/12/26",
+                "caption": "Billy Lies In Wait For Mr. Sims.."
+            },
+            {
+                "id": "77#14",
+                "title": "#14",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreib3uosgwxcpa3rbh73aw6sfwyahdswurwnx6diy5tzetbrsnops5q",
+                "size": "91KB",
+                "date": "15/12/26",
+                "caption": "Mr. Sims, Are You Hiding In There?"
+            },
+            {
+                "id": "77#15",
+                "title": "#15",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiaupxrltd7seirc6q3klyugoijruqnzjexfnmjdakmrkwjqd6kaaa",
+                "size": "117KB",
+                "date": "16/12/26",
+                "caption": "Mrs. Randall Joins The Naughty List."
+            },
+            {
+                "id": "77#FC",
+                "title": "#FC",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihx2xoakw7i2xgde5z67ir4pjh6grdifmakju7qpblofoe5zbw7tu",
+                "size": "124KB",
+                "date": "16/12/26",
+                "caption": "Santa's About To Go Postal!"
             }
         ],
         "Single Scoops": [
@@ -10423,6 +10567,14 @@ const database = {
                 "size": "109KB",
                 "date": "28/06/26",
                 "caption": "Spaceballs (1987)"
+            },
+            {
+                "id": "49#RO",
+                "title": "#RO",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid7kgkb6klkbuhhiupzioegojyhanefc4iwmi2f2ue2thk3dj4q5i",
+                "size": "124KB",
+                "date": "12/12/26",
+                "caption": "The Monster Club (1981)"
             }
         ],
         "Super_Sidekicks": [
@@ -10923,6 +11075,30 @@ const database = {
                 "size": "153KB",
                 "date": "03/12/26",
                 "caption": "Winona Brackett, Shotgun Bride"
+            },
+            {
+                "id": "64#54",
+                "title": "#54",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiedyr6syk2fukwxf4mzyfz6ntja6tawcmbbv7rp5abi644xhwt3v4",
+                "size": "174KB",
+                "date": "13/12/26",
+                "caption": "Bridget & John, Confessional"
+            },
+            {
+                "id": "64#55",
+                "title": "#55",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifaoeqxcmbtp65fi45n4ofi4nbk4mlkhwrsvdjvkoh4l7ozstv7ca",
+                "size": "147KB",
+                "date": "15/12/26",
+                "caption": "Isaac Forte, Eye For A Photo"
+            },
+            {
+                "id": "64#56",
+                "title": "#56",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihw4x3725omparcosltq2m3xowarw6cofm5boq6q52525434zyyku",
+                "size": "182KB",
+                "date": "16/12/26",
+                "caption": "Fire-Eater Johnny, Burning Desire"
             }
         ],
         "Ultimate_Series": [
@@ -11115,6 +11291,14 @@ const database = {
                 "caption": "Alien (1979)"
             },
             {
+                "id": "57#06",
+                "title": "#06",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreic2m4upjojmgxm2vtbhze3dkk7lha4rhrmslweviyi5pkqybyyxtu",
+                "size": "122KB",
+                "date": "16/12/26",
+                "caption": "Planet Of The Vampires (1965)"
+            },
+            {
                 "id": "57#FC1",
                 "title": "#FC1",
                 "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiav3l2cnsojkfmswwxqgkv6dkelclfg4mblztvhyarx2x6vai7fkq",
@@ -11129,6 +11313,14 @@ const database = {
                 "size": "130KB",
                 "date": "14/11/26",
                 "caption": "Class Of 1999 (1990)"
+            },
+            {
+                "id": "57#FC3",
+                "title": "#FC3",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigr33y6sds7gevj4e2osiws3dwaz4aozkclzacwbb3bggu2qwipwy",
+                "size": "91KB",
+                "date": "15/12/26",
+                "caption": "Black Christmas (1974)"
             }
         ],
         "Wild_Things": [
