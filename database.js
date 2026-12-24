@@ -8245,6 +8245,22 @@ const database = {
                 "size": "117KB",
                 "date": "20/12/26",
                 "caption": "Bell, Book & Candle (1958)"
+            },
+            {
+                "id": "79#RIP1",
+                "title": "#RIP1",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidkg6hbtsn2q4ijjw6xrcc4c4m2ez2hotdvndlax4imjujbqiyg4q",
+                "size": "130KB",
+                "date": "21/12/26",
+                "caption": "The Nature Of The Beast (1995)"
+            },
+            {
+                "id": "79#RIP2",
+                "title": "#RIP2",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreif22j53otxswomajxguwcvbbvukxcnfslkkc3io4e35m5jnliz24y",
+                "size": "112KB",
+                "date": "23/12/26",
+                "caption": "Escape From Alcatraz (1979)"
             }
         ],
         "Future_Shocks": [
