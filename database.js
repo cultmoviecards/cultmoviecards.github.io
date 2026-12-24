@@ -6659,6 +6659,70 @@ const database = {
                 "size": "126KB",
                 "date": "16/12/26",
                 "caption": "The Black Sleep (1956)"
+            },
+            {
+                "id": "78#17",
+                "title": "#17",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiesvojlofjy6ms5ewto6rfpwkzidq6lb5z666tawdwawoen66d5su",
+                "size": "121KB",
+                "date": "17/12/26",
+                "caption": "'A Girl Walks Home Alone At Night (2014)"
+            },
+            {
+                "id": "78#18",
+                "title": "#18",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigdogqfmjhywohe6u3wlb3f3ypg5m2wc3jddbhtlpcay6ryz6yl44",
+                "size": "124KB",
+                "date": "18/12/26",
+                "caption": "Angel Heart (1987)"
+            },
+            {
+                "id": "78#19",
+                "title": "#19",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreih2hvcllbd2hywy5qmswftcvyl3fzmstpjnh2y2ynlm6btqpbujui",
+                "size": "144KB",
+                "date": "19/12/26",
+                "caption": "Robocop (1987)"
+            },
+            {
+                "id": "78#20",
+                "title": "#20",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihjjbbiywb3pfgfb77erwlasrzedcup2bgf6wjkonmgwdrk5vy5ne",
+                "size": "128KB",
+                "date": "20/12/26",
+                "caption": "Nightbreed (1990)"
+            },
+            {
+                "id": "78#21",
+                "title": "#21",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigfbb4d3ta5eqbg3ntzb5oveoax7rtg7dpwpzw365o6uauojhfs3y",
+                "size": "126KB",
+                "date": "21/12/26",
+                "caption": "The Brides Of Dracula (1960)"
+            },
+            {
+                "id": "78#22",
+                "title": "#22",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihmr5kh3iuesnlhhlx4pkr2cnxjn36oxamiswemxtaiqquproet7e",
+                "size": "152KB",
+                "date": "22/12/26",
+                "caption": "Monty Python And The Holy Grail (1975)"
+            },
+            {
+                "id": "78#23",
+                "title": "#23",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigyyuw7v4lfc2ntjkj6wct4yzpmpczeyfgwiazsw7nflwuffsyfem",
+                "size": "137KB",
+                "date": "23/12/26",
+                "caption": "The Abominable Snowman (1957)"
+            },
+            {
+                "id": "78#24",
+                "title": "#24",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihryt5uiyqejw4r7kkdmmfxcpjqay33fuidryzkxqlzgum5ixmt7y",
+                "size": "140KB",
+                "date": "24/12/26",
+                "caption": "The 7th Voyage Of Sinbad (1958)"
             }
         ],
         "B-Movie_Bangers": [
@@ -7159,6 +7223,14 @@ const database = {
                 "size": "57KB",
                 "date": "07/11/26",
                 "caption": "Dune (1984)"
+            },
+            {
+                "id": "75#02",
+                "title": "#02",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiczr7h2bi2epdlebjfiy5sz3p766khyeokctk4vek3le2yiv34uh4",
+                "size": "101KB",
+                "date": "21/12/26",
+                "caption": "Naked Lunch (1991)"
             }
         ],
         "Cult_Leaders": [
@@ -7369,6 +7441,22 @@ const database = {
                 "size": "157KB",
                 "date": "01/12/26",
                 "caption": "Michael Caine as Jack Carter (1971)"
+            },
+            {
+                "id": "21#RIP10",
+                "title": "#RIP10",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihn5fuxomp6kgfckpdqniqxnpclkmwgw2zo3plykuq4ibi7r2yfaq",
+                "size": "216KB",
+                "date": "21/12/26",
+                "caption": "Lance Henriksen as Det. Hal Vukovich (1984)"
+            },
+            {
+                "id": "21#RIP11",
+                "title": "#RIP11",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiaeenhotq26fdm3qfhfimbjvhdzozre6imnqdj6mwzdbs47bztqeu",
+                "size": "206KB",
+                "date": "23/12/26",
+                "caption": "Clint Eastwood as Philo Beddoe (1978)"
             }
         ],
         "Cultoons": [
@@ -8133,6 +8221,30 @@ const database = {
                 "size": "150KB",
                 "date": "13/12/26",
                 "caption": "Jack Frost (1997)"
+            },
+            {
+                "id": "79#03",
+                "title": "#03",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidqnvrc2gx75nbpwziysnkwnmwkaxlllkuoxuhotlxwd2rwu7krme",
+                "size": "96KB",
+                "date": "18/12/26",
+                "caption": "Seance (2006)"
+            },
+            {
+                "id": "79#04",
+                "title": "#04",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreif3tbjj3cuws6qljl4zemg5x7a7y4rqvahcd5oiho5ysfxg3dx3gu",
+                "size": "164KB",
+                "date": "18/12/26",
+                "caption": "Silent Night, Deadly Night (2025)"
+            },
+            {
+                "id": "79#05",
+                "title": "#05",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiejgjgto47ddhzkl7fmoyuh7igcv4eorutnwxncvksplyye5v5aem",
+                "size": "117KB",
+                "date": "20/12/26",
+                "caption": "Bell, Book & Candle (1958)"
             }
         ],
         "Future_Shocks": [
@@ -9283,6 +9395,14 @@ const database = {
                 "caption": "The Faculty (1998)"
             },
             {
+                "id": "30#17",
+                "title": "#17",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreicnpjniaa3pb3cn5tdo6gumenfwcscbvwh7bpqdqmrinv3ynuvnxu",
+                "size": "127KB",
+                "date": "17/12/26",
+                "caption": "Galaxy Of Terror (1981)"
+            },
+            {
                 "id": "30#FC",
                 "title": "#FC",
                 "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiefedpysgi5bterrfsfbktquwhwefxo3fnnygchpcbj7m5nevr5la",
@@ -9355,6 +9475,14 @@ const database = {
                 "size": "229KB",
                 "date": "19/11/26",
                 "caption": "Raw Force (1982)"
+            },
+            {
+                "id": "45#09",
+                "title": "#09",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifuxwbknbi54rxtw75ytd7obwqy42pms6ounjhrok73scak3sntze",
+                "size": "225KB",
+                "date": "18/12/26",
+                "caption": "Hell Comes To Frogtown (1988)"
             },
             {
                 "id": "45#RO",
@@ -9485,6 +9613,14 @@ const database = {
                 "size": "94KB",
                 "date": "18/11/26",
                 "caption": "Sybil Danning as Stirba Crosscoe (1986)"
+            },
+            {
+                "id": "31#16",
+                "title": "#16",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigju57zqjs5j7vgdryx634teqk6rmnht5i4zmyhguorvgq3hi7fi4",
+                "size": "109KB",
+                "date": "19/12/26",
+                "caption": "Valerie Leon as Queen Tera (1971)"
             }
         ],
         "Kult_Kaiju": [
@@ -9583,6 +9719,14 @@ const database = {
                 "size": "132KB",
                 "date": "22/11/26",
                 "caption": "Dogora (1964)"
+            },
+            {
+                "id": "32#13",
+                "title": "#13",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreic3da5lejcfh2ej5cf3vp3cxkcgnhagw5kd6gzy7xoywbn7fdrwg4",
+                "size": "128KB",
+                "date": "20/12/26",
+                "caption": "Ghidorah, The Three-Headed Monster (1964)"
             }
         ],
         "Midnight_Cult_Series_IV": [
@@ -9681,6 +9825,14 @@ const database = {
                 "size": "122KB",
                 "date": "22/11/26",
                 "caption": "Zombie Flesh Eaters (1979)"
+            },
+            {
+                "id": "37#13",
+                "title": "#13",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiccamnebkjwnqzy342rfv6zge5y4saw4n5qzxbpj5uyw5lkj6kq4a",
+                "size": "87KB",
+                "date": "22/12/26",
+                "caption": "The Fog (1980)"
             },
             {
                 "id": "37#RO",
@@ -9827,6 +9979,14 @@ const database = {
                 "size": "96KB",
                 "date": "23/11/26",
                 "caption": "Robocop (1987)"
+            },
+            {
+                "id": "38#18",
+                "title": "#18",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifvyzivb7xfisujdjanr2nfjfqf5e2vwv3t6ofvbuaibfpzfni3za",
+                "size": "55KB",
+                "date": "23/12/26",
+                "caption": "Blade Runner (1982)"
             },
             {
                 "id": "38#FC",
@@ -10011,6 +10171,14 @@ const database = {
                 "size": "102KB",
                 "date": "24/11/26",
                 "caption": "Razorback (1984)"
+            },
+            {
+                "id": "39#11",
+                "title": "#11",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibnw6bz6ydtnahctybpsf4twgz3kjtwnhyuwk6lengschjm22eozi",
+                "size": "107KB",
+                "date": "24/12/26",
+                "caption": "Wake In Fright (1971)"
             },
             {
                 "id": "39#FC",
@@ -10373,6 +10541,78 @@ const database = {
                 "size": "117KB",
                 "date": "16/12/26",
                 "caption": "Mrs. Randall Joins The Naughty List."
+            },
+            {
+                "id": "77#16",
+                "title": "#16",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifza2srpovi5hbhhprs24wyqxukybryymav32t5njetddlyhpxjgi",
+                "size": "118KB",
+                "date": "17/12/26",
+                "caption": "Santa Pays A Visit To The Babysitter!"
+            },
+            {
+                "id": "77#17",
+                "title": "#17",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreib4q3rt3avwnefstyc6opqu2spvnkctmuuct5wmhnaodvw3glkqeq",
+                "size": "111KB",
+                "date": "17/12/26",
+                "caption": "The Babysitter Is Punished!"
+            },
+            {
+                "id": "77#18",
+                "title": "#18",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreif4g2jm3topuoqibtxxnevt3b5y2p4wezatgiqiaaijj5gjnec25a",
+                "size": "130KB",
+                "date": "18/12/26",
+                "caption": "..And Her Boyfriend Too!"
+            },
+            {
+                "id": "77#19",
+                "title": "#19",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiaa6dhadf7yqtbtxnrbnn4vwclickn53offetatr7qhud5xyppjvm",
+                "size": "98KB",
+                "date": "20/12/26",
+                "caption": "Santa 'Gifts' Cindy His Box Cutter.."
+            },
+            {
+                "id": "77#20",
+                "title": "#20",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidrr7wnrotnipwybj44e3xagayyp4bn4e3pm5b54rpavyjpl5z6ta",
+                "size": "133KB",
+                "date": "20/12/26",
+                "caption": "Somebody's Been Naughty.."
+            },
+            {
+                "id": "77#21",
+                "title": "#21",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreicap2upp2zi55a5tyc6ssnnq4uqszjaku4nkvl5littigiivu2dgu",
+                "size": "79KB",
+                "date": "22/12/26",
+                "caption": "Officer Barnes Shoots The Wrong Santa."
+            },
+            {
+                "id": "77#22",
+                "title": "#22",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigw24zzj4w4ndiw3a422fm7av4ehl2q37eprorqbbeofm7tvav5l4",
+                "size": "109KB",
+                "date": "23/12/26",
+                "caption": "..And Ends Up On The Naughty List!"
+            },
+            {
+                "id": "77#23",
+                "title": "#23",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidhzg3pnt2etkilobueqpwadcbyzm2ltjabamtidnios376synyuq",
+                "size": "90KB",
+                "date": "23/12/26",
+                "caption": "Billy Goes Back To The Orphanage.."
+            },
+            {
+                "id": "77#24",
+                "title": "#24",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihs7injn7lx3wvy4oizohqhz3mcs242mjc4ugk22tqxq4lap7qnxm",
+                "size": "118KB",
+                "date": "24/12/26",
+                "caption": "You're Safe Now.. Santa Claus Is Gone."
             },
             {
                 "id": "77#FC",
@@ -11099,6 +11339,30 @@ const database = {
                 "size": "182KB",
                 "date": "16/12/26",
                 "caption": "Fire-Eater Johnny, Burning Desire"
+            },
+            {
+                "id": "64#57",
+                "title": "#57",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreie4avk5pihpd4ykmxd4af4ko3jianved3ismwr3vwoqpfx5cpkdxu",
+                "size": "187KB",
+                "date": "17/12/26",
+                "caption": "Billy & Virgil, Butter Nuts"
+            },
+            {
+                "id": "64#58",
+                "title": "#58",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreic3luuvammdzj2dvwniazttbbaymfeldmagct4i7xf66md7lelj4u",
+                "size": "150KB",
+                "date": "17/12/26",
+                "caption": "Andy Conway, Baggage Handler"
+            },
+            {
+                "id": "64#59",
+                "title": "#59",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiafq4gskumgor3r5okibe5hb47co2uo5gitsaiydhfjlcuouy3o6u",
+                "size": "152KB",
+                "date": "17/12/26",
+                "caption": "Frat Boys, Cannibal House"
             }
         ],
         "Ultimate_Series": [
