@@ -8,7 +8,9 @@
 // so this cannot be used as an open proxy.
 //
 // Caching: successful images are stored in Cloudflare's cache for 30 days. Errors are never stored,
-// so a passing hiccup at Bluesky cannot leave a card broken. A failed fetch is retried once.
+// so a passing hiccup upstream cannot leave a card broken. A failed Bluesky fetch is retried once.
+// PostImages sometimes answers 503 for one particular address while the same file works at another, so a failed
+// postimg fetch is retried twice, each time with a throwaway tag on the address.
 
 const isBluesky = t => t.hostname === 'cdn.bsky.app' && t.pathname.startsWith('/img/');
 const isPostimg = t => t.hostname === 'i.postimg.cc' && /\.(png|jpe?g|webp)$/i.test(t.pathname);   // stills only, no GIFs
@@ -26,17 +28,22 @@ const fail = (status, message) =>
   new Response(message, { status, headers: { ...CORS, 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' } });
 
 async function fetchImage(target) {
+  const tagged = isPostimg(target);
+  const attempts = tagged ? 3 : 2;
   let last = 0;
-  for (let attempt = 1; attempt <= 2; attempt++) {
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    // The first try uses the plain address. postimg retries add a random tag, which postimg otherwise ignores.
+    const address = new URL(target);
+    if (tagged && attempt > 1) address.searchParams.set("retry", Math.random().toString(36).slice(2, 8));
     try {
       // cacheTtl: 0 keeps Cloudflare's fetch cache out of it; we do our own caching below, successes only.
-      const res = await fetch(target, { cf: { cacheTtl: 0, cacheEverything: false } });
+      const res = await fetch(address.toString(), { cf: { cacheTtl: 0, cacheEverything: false } });
       if (res.ok) return res;
       last = res.status;
       if (res.status < 500) break;   // a 4xx will not get better by asking again
       await res.body?.cancel();
     } catch (e) { last = 'network error'; }
-    if (attempt === 1) await new Promise(r => setTimeout(r, RETRY_DELAY_MS));
+    if (attempt < attempts) await new Promise(r => setTimeout(r, RETRY_DELAY_MS));
   }
   return { failed: last };
 }
@@ -61,7 +68,7 @@ export default {
     // Bluesky ignores this parameter. It gives the upstream request a fresh cache key, so error responses
     // that an earlier version of this Worker cached at Cloudflare (for up to 30 days) are never read back.
     if (isBluesky(target)) target.searchParams.set('cmc', '2');
-    const upstream = await fetchImage(target.toString());
+    const upstream = await fetchImage(target);
     if (upstream.failed !== undefined) return fail(502, 'Upstream returned ' + upstream.failed);
 
     const type = upstream.headers.get('Content-Type') || '';
