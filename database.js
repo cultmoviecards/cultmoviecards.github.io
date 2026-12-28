@@ -6723,6 +6723,30 @@ const database = {
                 "size": "140KB",
                 "date": "24/12/26",
                 "caption": "The 7th Voyage Of Sinbad (1958)"
+            },
+            {
+                "id": "78#25",
+                "title": "#25",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihlicwcv4ki252u6vclrxpr3npk3aqnp4lg5odq5ily7ptfjsoqbi",
+                "size": "129KB",
+                "date": "25/12/26",
+                "caption": "Creepshow (1982)"
+            },
+            {
+                "id": "78#26",
+                "title": "#26",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigqehatxsk4t3vk4yp4zfwijb6eecvzamlgf3kxe7jhld5zjpjpyi",
+                "size": "138KB",
+                "date": "26/12/26",
+                "caption": "The Revenge Of Frankenstein (1958)"
+            },
+            {
+                "id": "78#27",
+                "title": "#27",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidqaet4htepwjti3tbmpizdgp6iok43quqx2or5b7y6lppr6unydu",
+                "size": "141KB",
+                "date": "27/12/26",
+                "caption": "Them! (1954)"
             }
         ],
         "B-Movie_Bangers": [
@@ -8245,6 +8269,30 @@ const database = {
                 "size": "117KB",
                 "date": "20/12/26",
                 "caption": "Bell, Book & Candle (1958)"
+            },
+            {
+                "id": "79#06",
+                "title": "#06",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreia6utbzeo4blawfnhwwesj5bnmyae4htrr2y72cy7s46tn2ownkkq",
+                "size": "188KB",
+                "date": "26/12/26",
+                "caption": "New Group (2026)"
+            },
+            {
+                "id": "79#07",
+                "title": "#07",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiax3bekytsjs2deayoemixa7ek7swa7kzygakgrgjpzgh7xpfyo4a",
+                "size": "137KB",
+                "date": "26/12/26",
+                "caption": "Pumpkinhead (1988)"
+            },
+            {
+                "id": "79#08",
+                "title": "#08",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidzdvyv2iemh2m3lywll5nvc5jfgsbzny4gweqipozhqkgbc52kni",
+                "size": "111KB",
+                "date": "27/12/26",
+                "caption": "Jakob's Wife (2021)"
             },
             {
                 "id": "79#RIP1",
@@ -10069,6 +10117,14 @@ const database = {
                 "size": "177KB",
                 "date": "27/11/26",
                 "caption": "Xanadu (1980)"
+            },
+            {
+                "id": "56#08",
+                "title": "#08",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibzyh2lwosvmpdv4z3vwunftpff5mdwydwqaybmdc2bj6k4ovvicm",
+                "size": "161KB",
+                "date": "27/12/26",
+                "caption": "Little Shop Of Horrors (1986)"
             }
         ],
         "Mytho-Litho": [
@@ -10337,6 +10393,14 @@ const database = {
                 "size": "131KB",
                 "date": "25/11/26",
                 "caption": "The Mighty Peking Man (1977)"
+            },
+            {
+                "id": "42#10",
+                "title": "#10",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreie46oejfsi23isjs43dwvmhkovtl5tt7xg5o3tkrev32233ilj2lm",
+                "size": "147KB",
+                "date": "25/12/26",
+                "caption": "A Fistful Of Dollars (1964)"
             },
             {
                 "id": "42#M4",
@@ -10637,6 +10701,30 @@ const database = {
                 "size": "124KB",
                 "date": "16/12/26",
                 "caption": "Santa's About To Go Postal!"
+            },
+            {
+                "id": "77#S1",
+                "title": "#S1",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreih2m7kpupxztx2s2qtj2vmrgdoy3tkv5uy3lnxmxsv6wsjb2s4wo4",
+                "size": "135KB",
+                "date": "25/12/26",
+                "caption": "Moral Panic And Outrage In The US!"
+            },
+            {
+                "id": "77#S2",
+                "title": "#S2",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihi4yvcd5u5bjji3p6whmesr3wmly2i7kbglczadizi4zda564v6q",
+                "size": "119KB",
+                "date": "26/12/26",
+                "caption": "Original Theatrical Poster, 1984"
+            },
+            {
+                "id": "77#S3",
+                "title": "#S3",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid2fsedpumt3arszbt4fphlzpm44ffx7unmyjrj3wi4ct3ztn2vcm",
+                "size": "138KB",
+                "date": "27/12/26",
+                "caption": "NECA 'Billy Chapman' Figure"
             }
         ],
         "Single Scoops": [
@@ -11527,6 +11615,14 @@ const database = {
                 "size": "103KB",
                 "date": "03/12/26",
                 "caption": "The Tingler (1959)"
+            },
+            {
+                "id": "63#XM",
+                "title": "#XM",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidmhijelisgujfga57vjhiaht5epabhhqprk54hwbzymevio5oeri",
+                "size": "98KB",
+                "date": "24/12/26",
+                "caption": "Trading Places (1983)"
             }
         ],
         "Void_Wars": [
@@ -11747,6 +11843,14 @@ const database = {
                 "size": "131KB",
                 "date": "26/11/26",
                 "caption": "Humanoids From The Deep (1980)"
+            },
+            {
+                "id": "43#19",
+                "title": "#19",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifd7hyy2i3za2ldfzvuhna72uyzwem2czeojlhccqy3pnq6vl6mpy",
+                "size": "122KB",
+                "date": "26/12/26",
+                "caption": "The Food Of The Gods (1976)"
             },
             {
                 "id": "43#ESE",
