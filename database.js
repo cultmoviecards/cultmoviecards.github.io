@@ -6747,6 +6747,30 @@ const database = {
                 "size": "141KB",
                 "date": "27/12/26",
                 "caption": "Them! (1954)"
+            },
+            {
+                "id": "78#28",
+                "title": "#28",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibzwrn24ozrm67jimthxduzjlgaauji6kibuswll4obvvgecg7yma",
+                "size": "123KB",
+                "date": "28/12/26",
+                "caption": "The Beyond (1981)"
+            },
+            {
+                "id": "78#29",
+                "title": "#29",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreietaxglytrigflw2cexl7qhxe343pefekmayngxnvkdtmxonucnnm",
+                "size": "152KB",
+                "date": "29/12/26",
+                "caption": "Legend (1985)"
+            },
+            {
+                "id": "78#30",
+                "title": "#30",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifa42dq2fb474rehpteq46qtqrs3qpecba5fidsdhqa4vb34rij3m",
+                "size": "147KB",
+                "date": "30/12/26",
+                "caption": "The Wicker Man (1973)"
             }
         ],
         "B-Movie_Bangers": [
@@ -8295,6 +8319,22 @@ const database = {
                 "caption": "Jakob's Wife (2021)"
             },
             {
+                "id": "79#09",
+                "title": "#09",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiedcobmtwnie6msjedh57vlqgkqncuyze6looz42ono6f2qlphrii",
+                "size": "136KB",
+                "date": "28/12/26",
+                "caption": "Shadow In The Cloud (2020)"
+            },
+            {
+                "id": "79#10",
+                "title": "#10",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibqsu42ymiww6r7bxwmwxxlgodtsdyaqb3kat5y7wvoehzztmnlmy",
+                "size": "135KB",
+                "date": "29/12/26",
+                "caption": "Let The Right One In (2008)"
+            },
+            {
                 "id": "79#RIP1",
                 "title": "#RIP1",
                 "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidkg6hbtsn2q4ijjw6xrcc4c4m2ez2hotdvndlax4imjujbqiyg4q",
@@ -8747,6 +8787,14 @@ const database = {
                 "size": "160KB",
                 "date": "20/11/26",
                 "caption": "The Empire Strikes Back (1980)"
+            },
+            {
+                "id": "69#27",
+                "title": "#27",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidljirgcfh6obahg7glovzdwowlfzsbabnaue4r4tnom3ye4f453i",
+                "size": "188KB",
+                "date": "29/12/26",
+                "caption": "Tremors (1990)"
             },
             {
                 "id": "69#A1",
@@ -10483,6 +10531,14 @@ const database = {
                 "size": "191KB",
                 "date": "29/11/26",
                 "caption": "The Kid With The Golden Arm (1979)"
+            },
+            {
+                "id": "55#09",
+                "title": "#09",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreih7po5alce3redxbuw5vhvagiq6xlgsglnoyekcp2ef26cu5wksby",
+                "size": "175KB",
+                "date": "29/12/26",
+                "caption": "Invincible Shaolin (1978)"
             }
         ],
         "Silent_Night_Deadly_Night": [
@@ -10725,6 +10781,30 @@ const database = {
                 "size": "138KB",
                 "date": "27/12/26",
                 "caption": "NECA 'Billy Chapman' Figure"
+            },
+            {
+                "id": "77#S4",
+                "title": "#S4",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreid5yqqe7jv3od7jzsdwzhyjybtecpop27txs5tkpe3ygr6roawwzq",
+                "size": "154KB",
+                "date": "28/12/26",
+                "caption": "Silent Night, Deadly Night (1984)"
+            },
+            {
+                "id": "77#S5",
+                "title": "#S5",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigbwdu5stdwjjnpxaghrqwqhatglfbbkezlrjfgchjr2nkypdapty",
+                "size": "137KB",
+                "date": "29/12/26",
+                "caption": "Ira's Toys, Heber City, Utah"
+            },
+            {
+                "id": "77#S6",
+                "title": "#S6",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreififijcvvtmcrjpiww4jkqdv2h3spsuezdcermslsejwojh45i2cy",
+                "size": "130KB",
+                "date": "30/12/26",
+                "caption": "Original Poster Art, Burt Kleeger"
             }
         ],
         "Single Scoops": [
@@ -10895,6 +10975,14 @@ const database = {
                 "size": "51KB",
                 "date": "28/11/26",
                 "caption": "Krull (1983)"
+            },
+            {
+                "id": "49#09",
+                "title": "#09",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibyl7drt5r5kjevpsm5jvkgxncdib5qrkebj3m76b4c7fdwhhzgrq",
+                "size": "51KB",
+                "date": "28/12/26",
+                "caption": "Repo Man (1984)"
             },
             {
                 "id": "49#FC",
