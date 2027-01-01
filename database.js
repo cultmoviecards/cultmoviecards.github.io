@@ -6769,6 +6769,14 @@ const database = {
                 "size": "51KB",
                 "date": "12/10/26",
                 "caption": "Invaders From Mars (1953)"
+            },
+            {
+                "id": "15#22",
+                "title": "#22",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigypzbruwsxfu47cffzslnwykgaidut7thopkq4tcfa32p5zkgy4y",
+                "size": "69KB",
+                "date": "31/12/26",
+                "caption": "It Came From Outer Space (1953)"
             }
         ],
         "60s_Cult_Chillers": [
@@ -7037,6 +7045,14 @@ const database = {
                 "size": "147KB",
                 "date": "30/12/26",
                 "caption": "The Wicker Man (1973)"
+            },
+            {
+                "id": "78#31",
+                "title": "#31",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifznoemk2sbcybfmol5iin32q5527ggg74vnfwfi6kzemdhzqj6xq",
+                "size": "147KB",
+                "date": "31/12/26",
+                "caption": "Excalibur (1981)"
             }
         ],
         "B-Movie_Bangers": [
@@ -8599,6 +8615,38 @@ const database = {
                 "size": "135KB",
                 "date": "29/12/26",
                 "caption": "Let The Right One In (2008)"
+            },
+            {
+                "id": "79#11",
+                "title": "#11",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifrsg2godw5p55dfi6f5uyghms5o6gsuuujm33pyjotdc75u7jl6q",
+                "size": "151KB",
+                "date": "30/12/26",
+                "caption": "Street Trash (1987)"
+            },
+            {
+                "id": "79#12",
+                "title": "#12",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiehtujmy7lnmtdfzwyq326njpnsmoeslip4bgyizrzzdkozwlk56e",
+                "size": "142KB",
+                "date": "30/12/26",
+                "caption": "Basket Case (1981)"
+            },
+            {
+                "id": "79#13",
+                "title": "#13",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreic6sswtqq5d7ae4vzt7btjxzcl5ccnmdyh2oapbkiuqkhjezevk24",
+                "size": "94KB",
+                "date": "31/12/26",
+                "caption": "New Year's Evil (1980)"
+            },
+            {
+                "id": "79#14",
+                "title": "#14",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreigl6zfp3ews4y46dxnddoliwe2uqgutbr7cy5nnopfpcmwprpij7i",
+                "size": "153KB",
+                "date": "31/12/26",
+                "caption": "Antisocial (2013)"
             },
             {
                 "id": "79#RIP1",
@@ -10909,6 +10957,14 @@ const database = {
                 "size": "113KB",
                 "date": "30/09/26",
                 "caption": "Reggie Dunlop, Slap Shot (1977)"
+            },
+            {
+                "id": "59#05",
+                "title": "#05",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiajrup3ua7jq6u7dyezasgp57gjigcsa52oi2pztf3nwsa5dks74u",
+                "size": "110KB",
+                "date": "30/12/26",
+                "caption": "Jesus Quintana, The Big Lebowski (1998)"
             }
         ],
         "Sticker Shots": [
@@ -11555,6 +11611,16 @@ const database = {
                 "size": "152KB",
                 "date": "17/12/26",
                 "caption": "Frat Boys, Cannibal House"
+            }
+        ],
+        "The_Thing": [
+            {
+                "id": "80#WW",
+                "title": "#WW",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreibskin4znxotpcdqso4vzxpjqzazm65cjef73oybbjbqpqybsc5qm",
+                "size": "194KB",
+                "date": "31/12/26",
+                "caption": "Wax Wrapper, 'The Thing'"
             }
         ],
         "Ultimate_Series": [
