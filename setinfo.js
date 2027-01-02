@@ -84,6 +84,7 @@ const setInfo = {
     "THE_HUNGER": "Eternal youth has a price. This set captures the cold, stylish seduction of Tony Scott's vampire tale, from smoky nightclubs to the slow decay of forever.",
     "THE_LOST_BOYS": "Our very first *community-voted* card series, The Lost Boys pipped both The Warriors and Flash Gordon to the post to earn a place in the annuls of CMC history!",
     "THE_NINTH_CONFIGURATION": "Part war film, part psychological spiral, this set explores madness, morality and the thin line between them. Expect intense moments, strange humour and conversations that linger long after they end.",
+    "THE_THING": "Our third *community-voted* card series, The Thing pipped both The Shining and 30 Days Of Night to the post to earn a place in the annuls of CMC history!",
     "THIS_IS_SPINAL_TAP": "Turn it up to eleven. This set celebrates the chaos, comedy and sheer absurdity of rock ‘n’ roll excess, where everything goes wrong in the most entertaining way possible.",
     "ULTIMATE_SERIES": "The definitive list. This set counts down the top 100 cult movies of all time, each one earning its place with an extra helping of attitude.",
     "VIDEODROME": "Long live the new flesh. This set dives into media, control and the blurring line between screen and reality in one of cult cinema’s most iconic visions.",
