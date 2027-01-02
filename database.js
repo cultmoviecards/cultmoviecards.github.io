@@ -6803,6 +6803,14 @@ const database = {
                 "size": "107KB",
                 "date": "01/12/26",
                 "caption": "Eyes Without A Face (1960)"
+            },
+            {
+                "id": "71#04",
+                "title": "#04",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiaiyjl4kbqmvuksvdlnf7nr2khfd624vip2ji5nrmqhxz3r4kn2mu",
+                "size": "67KB",
+                "date": "01/01/27",
+                "caption": "Carnival Of Souls (1962)"
             }
         ],
         "Advent_Calendar_2026": [
@@ -8647,6 +8655,22 @@ const database = {
                 "size": "153KB",
                 "date": "31/12/26",
                 "caption": "Antisocial (2013)"
+            },
+            {
+                "id": "79#15",
+                "title": "#15",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiaqlr2t3ob27wolubqdfped23tu7b7blzqmqgrrl4jokoyya35qz4",
+                "size": "127KB",
+                "date": "01/01/27",
+                "caption": "Frankenhooker (1990)"
+            },
+            {
+                "id": "79#16",
+                "title": "#16",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreifpi4wqqdvz3kfyvs2kgmottodjvfgqtgiqvu3nmetr74uhfdjlke",
+                "size": "159KB",
+                "date": "01/01/27",
+                "caption": "Doom Asylum (1988)"
             },
             {
                 "id": "79#RIP1",
@@ -11621,6 +11645,30 @@ const database = {
                 "size": "194KB",
                 "date": "31/12/26",
                 "caption": "Wax Wrapper, 'The Thing'"
+            },
+            {
+                "id": "80#T1",
+                "title": "#T1",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreihfy2ctiohkjf7ngnzryjsdekhnq5yxhmfngvqa4f4wjiqc3nqneq",
+                "size": "148KB",
+                "date": "01/01/27",
+                "caption": "Title Card, 'The Thing'"
+            },
+            {
+                "id": "80#01",
+                "title": "#01",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreidfbq3fthpgpznfyw6cu5hzd5a4konetkhhsuplan6kjw2ngadwhm",
+                "size": "111KB",
+                "date": "01/01/27",
+                "caption": "An Alien Saucer Hurtles Towards Earth.."
+            },
+            {
+                "id": "80#02",
+                "title": "#02",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreig37ilni54lxj36rzdhxn5g76pjwxnflenehaozpq77tq2544jguu",
+                "size": "147KB",
+                "date": "02/01/27",
+                "caption": "Poor Baby.. You're Startin' To Lose It.."
             }
         ],
         "Ultimate_Series": [
@@ -11769,6 +11817,14 @@ const database = {
                 "size": "103KB",
                 "date": "03/12/26",
                 "caption": "The Tingler (1959)"
+            },
+            {
+                "id": "63#NY",
+                "title": "#NY",
+                "file": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gy2widezhtgp4iwhdlz6ojyv/bafkreiaochzr2zgkc7djjfzueyemlpwlgp5zyc5xlyrzmmfjxbklqgyuoq",
+                "size": "56KB",
+                "date": "01/01/27",
+                "caption": "The Phantom Carriage (1921)"
             },
             {
                 "id": "63#XM",
